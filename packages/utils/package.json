@@ -45,12 +45,12 @@
     "build:fast": "tsdown --no-dts"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.105",
-    "@ai-sdk/google": "4.0.121",
-    "@ai-sdk/openai": "4.0.118",
+    "@ai-sdk/anthropic": "4.0.107",
+    "@ai-sdk/google": "4.0.125",
+    "@ai-sdk/openai": "4.0.122",
     "@browser-ai/core": "3.0.4",
     "@types/culori": "4.0.1",
-    "ai": "7.0.173",
+    "ai": "7.0.181",
     "culori": "4.0.2",
     "zod": "4.6.7"
   }
