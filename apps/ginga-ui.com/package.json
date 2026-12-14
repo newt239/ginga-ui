@@ -12,7 +12,7 @@
     "@ginga-ui/core": "workspace:*",
     "@ginga-ui/utils": "workspace:*",
     "@neondatabase/serverless": "1.2.1",
-    "lucide-react": "1.74.0",
+    "lucide-react": "1.78.0",
     "next": "16.4.6",
     "react": "19.3.1",
     "react-aria-components": "1.22.1",
