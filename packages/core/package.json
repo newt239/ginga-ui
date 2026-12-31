@@ -50,11 +50,11 @@
   },
   "dependencies": {
     "@ginga-ui/utils": "workspace:*",
-    "react-aria": "3.53.1",
-    "react-aria-components": "1.22.1"
+    "react-aria": "3.54.0",
+    "react-aria-components": "1.23.0"
   },
   "devDependencies": {
-    "lucide-react": "1.78.0",
+    "lucide-react": "1.96.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
